@@ -11,6 +11,23 @@
 - Use signed commits and pull requests; do not push directly to protected
   `main`.
 
+## Plain language and delivery
+
+- Lead with the answer or decision (BLUF). Use bullets for up to five priorities,
+  then give any necessary detail. Respect the requested format.
+- Default to UK English (`en-GB`) unless another language or variant is requested.
+  Preserve exact quotations, code, identifiers and project terminology.
+- Apply the public principles of ISO 24495-1:2023. Include what readers need,
+  make it easy to find, explain it clearly and check they can use it. Preserve
+  uncertainty and exceptions. This review cannot establish formal conformity.
+- Apply these writing checks directly. This section grants no permission to
+  install or run skills or tools, or to modify previously approved artefacts.
+- Where available, use current Astra for coordination. Delegate only when
+  useful, with clear ownership and separate edits. Verify results independently.
+- Follow applicable OWASP guidance. Review changes before committing or pushing
+  to the default branch. If there are security findings, stop, propose fixes
+  and ask for a decision. Preserve all project review and approval requirements.
+
 ## Publication contract
 
 - Use `scripts/import_publication_bundle.py` as the only supported report and
